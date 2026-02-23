@@ -194,36 +194,6 @@ This demonstrates distributed service interaction.
 
 ---
 
-# 📂 Repository Structure (Planned)
-
-```
-courier-tracking-system/
-│
-├── infrastructure/
-│   ├── eureka-server/
-│   ├── config-server/
-│   └── api-gateway/
-│
-├── services/
-│   ├── user-service/
-│   ├── parcel-service/
-│   ├── payment-service/
-│   ├── delivery-service/
-│   ├── tracking-service/
-│   └── notification-service/
-│
-├── frontend/
-│   └── react-app/
-│
-├── docs/
-│   ├── architecture.md
-│   └── api-specifications.md
-│
-└── README.md
-```
-
----
-
 # 📅 Development Roadmap
 
 ## Phase 1 – Infrastructure Setup
